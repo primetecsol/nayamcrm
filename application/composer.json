@@ -1,0 +1,14 @@
+{
+    "name": "project/nayamcrm",
+    "type": "project",
+    "authors": [
+        {
+            "name": "PBICF",
+            "email": "personnelbranch.icf@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "bainternet/php-hooks": "^1.0"
+    }
+}
