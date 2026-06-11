@@ -15,6 +15,6 @@ class Authentication extends App_Controller
 
     public function login()
     {
-        return $this->view('admin/authentication/index');
+        $this->view('admin/authentication/index');
     }
 }

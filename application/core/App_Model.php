@@ -15,9 +15,7 @@ class App_Model extends CI_Model {
         
         parent::__construct();
 
-        $this->db->reconnect();
-
-        hooks()->do_action('model_initialized', $this);
+        hooks()->doAction('model_initialized', $this);
     }
 
 }
