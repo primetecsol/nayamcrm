@@ -7,8 +7,14 @@
             "email": "personnelbranch.icf@gmail.com"
         }
     ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/primetecsol/php-hook-system"
+        }
+    ],
     "require": {
         "php": "^8.2",
-        "bainternet/php-hooks": "^1.0"
+        "primetecsol/php-hook-system": "dev-master"
     }
 }

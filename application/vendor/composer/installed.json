@@ -1,50 +1,47 @@
 {
     "packages": [
         {
-            "name": "bainternet/php-hooks",
-            "version": "1.0.0",
-            "version_normalized": "1.0.0.0",
+            "name": "primetecsol/php-hook-system",
+            "version": "dev-master",
+            "version_normalized": "dev-master",
             "source": {
                 "type": "git",
-                "url": "https://github.com/bainternet/PHP-Hooks.git",
-                "reference": "c45a4d1b1c630c52cf7483424d222049e1b7d341"
+                "url": "https://github.com/primetecsol/php-hook-system.git",
+                "reference": "03123178f3975a9be6dc32925319a2ed5e9208c8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bainternet/PHP-Hooks/zipball/c45a4d1b1c630c52cf7483424d222049e1b7d341",
-                "reference": "c45a4d1b1c630c52cf7483424d222049e1b7d341",
+                "url": "https://api.github.com/repos/primetecsol/php-hook-system/zipball/03123178f3975a9be6dc32925319a2ed5e9208c8",
+                "reference": "03123178f3975a9be6dc32925319a2ed5e9208c8",
                 "shasum": ""
             },
-            "time": "2015-09-07T12:11:17+00:00",
+            "require": {
+                "php": ">=8.4"
+            },
+            "time": "2026-06-11T15:40:39+00:00",
+            "default-branch": true,
             "type": "library",
             "installation-source": "dist",
             "autoload": {
-                "files": [
-                    "php-hooks.php"
-                ]
+                "psr-4": {
+                    "Primetecsol\\PhpHookSystem\\": "src/"
+                }
             },
-            "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "GPL-3.0"
+                "MIT"
             ],
             "authors": [
                 {
-                    "name": "Ohad Raz",
-                    "homepage": "https://en.bainternet.info/"
+                    "name": "PRAVIN KUMAR",
+                    "email": "30704490+pravinkumarravi@users.noreply.github.com"
                 }
             ],
-            "description": "A fork of the WordPress filters hook system rolled in to a class to be ported into any PHP-based system",
-            "homepage": "http://bainternet.github.io/PHP-Hooks/",
-            "keywords": [
-                "actions",
-                "filters",
-                "hooks"
-            ],
+            "description": "A WordPress-like hook system (actions and filters) for PHP 8.4+ applications",
             "support": {
-                "issues": "https://github.com/bainternet/PHP-Hooks/issues",
-                "source": "https://github.com/bainternet/PHP-Hooks/tree/master"
+                "source": "https://github.com/primetecsol/php-hook-system/tree/master",
+                "issues": "https://github.com/primetecsol/php-hook-system/issues"
             },
-            "install-path": "../bainternet/php-hooks"
+            "install-path": "../primetecsol/php-hook-system"
         }
     ],
     "dev": true,

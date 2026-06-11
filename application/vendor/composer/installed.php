@@ -1,28 +1,30 @@
 <?php return array(
     'root' => array(
         'name' => 'project/nayamcrm',
-        'pretty_version' => 'dev-develop',
-        'version' => 'dev-develop',
-        'reference' => '3bb853dc4d067848438771449093b732f0c1e81f',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '510fed849303c74508ab2f3eba961a97e3d2959b',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
         'dev' => true,
     ),
     'versions' => array(
-        'bainternet/php-hooks' => array(
-            'pretty_version' => '1.0.0',
-            'version' => '1.0.0.0',
-            'reference' => 'c45a4d1b1c630c52cf7483424d222049e1b7d341',
+        'primetecsol/php-hook-system' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '03123178f3975a9be6dc32925319a2ed5e9208c8',
             'type' => 'library',
-            'install_path' => __DIR__ . '/../bainternet/php-hooks',
-            'aliases' => array(),
+            'install_path' => __DIR__ . '/../primetecsol/php-hook-system',
+            'aliases' => array(
+                0 => '9999999-dev',
+            ),
             'dev_requirement' => false,
         ),
         'project/nayamcrm' => array(
-            'pretty_version' => 'dev-develop',
-            'version' => 'dev-develop',
-            'reference' => '3bb853dc4d067848438771449093b732f0c1e81f',
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '510fed849303c74508ab2f3eba961a97e3d2959b',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
