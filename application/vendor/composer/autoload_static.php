@@ -6,8 +6,18 @@ namespace Composer\Autoload;
 
 class ComposerStaticInitdc0afb462cacd829b423f9cdd947ed17
 {
-    public static $files = array (
-        '667cc95664d6c215f7ab16c740dc2fba' => __DIR__ . '/..' . '/bainternet/php-hooks/php-hooks.php',
+    public static $prefixLengthsPsr4 = array (
+        'P' => 
+        array (
+            'Primetecsol\\PhpHookSystem\\' => 26,
+        ),
+    );
+
+    public static $prefixDirsPsr4 = array (
+        'Primetecsol\\PhpHookSystem\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/primetecsol/php-hook-system/src',
+        ),
     );
 
     public static $classMap = array (
@@ -17,6 +27,8 @@ class ComposerStaticInitdc0afb462cacd829b423f9cdd947ed17
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
+            $loader->prefixLengthsPsr4 = ComposerStaticInitdc0afb462cacd829b423f9cdd947ed17::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitdc0afb462cacd829b423f9cdd947ed17::$prefixDirsPsr4;
             $loader->classMap = ComposerStaticInitdc0afb462cacd829b423f9cdd947ed17::$classMap;
 
         }, null, ClassLoader::class);

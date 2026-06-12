@@ -6,4 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'Primetecsol\\PhpHookSystem\\' => array($vendorDir . '/primetecsol/php-hook-system/src'),
 );
